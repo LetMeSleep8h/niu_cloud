@@ -1,7 +1,8 @@
 package com.peng.niu_picture.mapper;
 
-import com.peng.niu_picture.domain.User;
+
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+import com.peng.niu_picture.model.entity.User;
 
 /**
 * @author 彭

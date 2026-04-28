@@ -1,4 +1,4 @@
-package com.yupi.yupicturebackend.common;
+package com.peng.niu_picture.common;
 
 import lombok.Data;
 

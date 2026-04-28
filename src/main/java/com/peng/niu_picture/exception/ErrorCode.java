@@ -1,4 +1,4 @@
-package com.yupi.yupicturebackend.exception;
+package com.peng.niu_picture.exception;
 
 import lombok.Getter;
 

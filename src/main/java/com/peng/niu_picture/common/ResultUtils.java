@@ -1,6 +1,7 @@
-package com.yupi.yupicturebackend.common;
+package com.peng.niu_picture.common;
 
-import com.yupi.yupicturebackend.exception.ErrorCode;
+
+import com.peng.niu_picture.exception.ErrorCode;
 
 /**
  * 响应工具类

@@ -1,4 +1,6 @@
-package com.yupi.yupicturebackend.exception;
+package com.peng.niu_picture.exception;
+
+
 
 /**
  * 异常处理工具类
